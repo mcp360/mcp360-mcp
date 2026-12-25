@@ -1,6 +1,8 @@
 <div align="center">
 
 # 🚀 MCP360 Universal Gateway
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-mcp360-unified-gateway-mcp-ba141b0e/badge.svg)](https://www.tensorblock.co/mcp/servers/github-mcp360-unified-gateway-mcp-ba141b0e)
+
 
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
